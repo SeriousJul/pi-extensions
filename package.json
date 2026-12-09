@@ -71,7 +71,7 @@
     "skills:add": "node scripts/skills/add.mjs"
   },
   "dependencies": {
-    "@colbymchenry/codegraph": "^1.6.5",
+    "@colbymchenry/codegraph": "^1.6.7",
     "jiti": "^2.7.0",
     "vscode-jsonrpc": "^10.0.2",
     "vscode-languageserver-protocol": "^3.18.7"
